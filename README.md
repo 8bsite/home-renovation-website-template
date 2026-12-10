@@ -1,6 +1,6 @@
 # Free HTML home renovation website template with scroll animations and no libraries
 
-Home renovation website template: one free HTML file for a design-and-build firm that does kitchens, extensions, lofts and bathrooms. A four-stage method, six services drawn as rooms of a floor plan, square-foot prices, a site diary and a visit form sit on graph paper with pencil notes. Its scroll motion is CSS, with no libraries.
+Home renovation website template: one free HTML file for a design-and-build firm that does kitchens, extensions, lofts and bathrooms. Among free renovation website templates it is built around a four-stage method, square-foot prices and a weekly site diary, with six rooms drawn as a floor plan on graph paper. Its scroll motion is CSS, with no libraries.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -65,15 +65,15 @@ No agent? Click **[Use this template](https://github.com/new?template_name=home-
 **Does it work as a construction company website, or only for renovations?**  
 It works for any firm that quotes by area and wants to show its process, such as extension, loft or kitchen builders. Rename the six rooms, packages and projects. The copy talks about older houses and snag lists, so a firm doing commercial or large new builds should choose another template.
 
-**Where does the site-visit form send enquiries?**  
-Nowhere yet. It requires a name and phone, shows the thank-you line and resets, sending nothing. Connect Formspree or Netlify Forms using the steps in AGENTS.md, or delete the form and keep the phone and email links. Without JavaScript the form posts to #contact.
+**Can homeowners request a quote or a visit through this remodeling website?**  
+It has a site-visit form asking for name, phone, email, postcode, the room and the job, promising a call within one working day. It sends nothing yet: connect Formspree or Netlify Forms using AGENTS.md, or delete the form and keep the phone and email links. There is no price calculator.
 
 **Can I get a site like this without editing code?**  
 Yes, with [8B's AI website builder](https://8b.com/). You describe the site in a sentence and its engine designs a new site of its own, not this template. Designing and restyling are free; publishing with hosting and SSL, HTML export and AI edits in chat are on Pro at $9 a month billed yearly. It also runs inside Claude and ChatGPT.
 
 ## Is it the right base?
 
-Pick this home renovation website template for Claude Code when you need a house renovation website selling design and build, with a process, prices and a diary. The light build has no animation library: about 30 KB gzipped against 76 KB for the GSAP version. A builder who wants stark black and white with one red should use the [general contractor](https://8b.com/templates/ashlar/) template. Weak spot: on wide screens the project cards enter a pinned screen from the right, so at first mostly the heading shows.
+Pick this home renovation website template for Claude Code when you need a house renovation website selling design and build, with a process, prices and a diary. The light build has no animation library, about 30 KB gzipped against 76 KB for GSAP. A builder who wants stark black and white with one red should use the [general contractor](https://8b.com/templates/ashlar/) template. Weak spot: on wide screens the project cards enter a pinned screen from the right, so first only the heading shows.
 
 ## Before you publish
 
@@ -82,7 +82,7 @@ Pick this home renovation website template for Claude Code when you need a house
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 118 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 125 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
 A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 109 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
